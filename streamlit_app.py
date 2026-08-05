@@ -1,10 +1,10 @@
-"""Streamlit frontend for AI-ROBO-ADVISOR."""
+"""Streamlit frontend for QuantPulse AI."""
 
 import pandas as pd
 import streamlit as st
 from local_app import MODEL_PARAMS, TICKER_DATA, recommend
 
-st.set_page_config(page_title="AI Robo Advisor", page_icon="📈", layout="wide")
+st.set_page_config(page_title="QuantPulse AI", page_icon="📈", layout="wide")
 
 st.markdown(
     """
@@ -35,7 +35,7 @@ st.markdown(
 st.markdown(
     """
     <div class="hero">
-      <h1>📈 AI Robo Advisor</h1>
+      <h1>📈 QuantPulse AI</h1>
       <p>Serverless-ready ML stock signal &amp; explanation engine powered by Logistic Regression</p>
     </div>
     """,

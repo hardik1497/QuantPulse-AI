@@ -1,4 +1,4 @@
-"""Local web app for AI-ROBO-ADVISOR (no AWS or external packages required)."""
+"""Local web app for QuantPulse AI (no AWS or external packages required)."""
 
 import csv
 import json
@@ -106,7 +106,7 @@ HTML_PAGE = """<!DOCTYPE html>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Robo Advisor</title>
+  <title>QuantPulse AI</title>
   <style>
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0f172a; color: #e2e8f0; margin: 0; padding: 32px 16px; }
     .card { max-width: 640px; margin: 0 auto; background: #1e293b; border-radius: 12px; padding: 24px; box-shadow: 0 10px 30px rgba(0,0,0,0.35); }
@@ -125,7 +125,7 @@ HTML_PAGE = """<!DOCTYPE html>
 </head>
 <body>
   <div class="card">
-    <h1>AI Robo Advisor</h1>
+    <h1>QuantPulse AI</h1>
     <p class="sub">Local inference using <code>model_params.json</code> &amp; <code>raw_ohlcv_top50.csv</code></p>
     <label for="ticker">Select Stock Ticker</label>
     <select id="ticker"></select>
@@ -206,5 +206,5 @@ class Handler(BaseHTTPRequestHandler):
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", 8000))
     server = HTTPServer(("127.0.0.1", port), Handler)
-    print(f"AI Robo Advisor running at http://127.0.0.1:{port} ({len(TICKER_DATA)} tickers loaded)")
+    print(f"QuantPulse AI running at http://127.0.0.1:{port} ({len(TICKER_DATA)} tickers loaded)")
     server.serve_forever()

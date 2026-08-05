@@ -1,4 +1,4 @@
-# AI-Powered Robo Advisor for Wealth Management
+# QuantPulse AI — Wealth Management & Stock Signal Engine
 
 **Course Project – Build AI with AWS**
 
